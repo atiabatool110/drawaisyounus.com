@@ -1,0 +1,4 @@
+Contact: mailto:awais@bzu.edu.pk
+Expires: 2027-11-30T23:59:00.000Z
+Preferred-Languages: en
+Canonical: https://awaisyounus.com/.well-known/security.txt
