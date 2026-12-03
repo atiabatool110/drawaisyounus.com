@@ -1,0 +1,68 @@
+[
+  { "level": "PhD", "year": 2026, "student": "Khizra Buksh", "title": "Study of Some Characteristics of Generalized Caputo Fractional Control Systems" },
+  { "level": "PhD", "year": 2024, "student": "Irum Ghaffar", "title": "Some Optimization Problems in Fuzzy Environment and Applications" },
+  { "level": "PhD", "year": 2024, "student": "Zoubia Dastgeer", "title": "On Distinguishability of Some Differential Algebraic Control Systems" },
+  { "level": "PhD", "year": 2023, "student": "Gulnaz Atta", "title": "Some Characterizations of Dichotomies of Impulsive Dynamic Systems on Time Scales" },
+  { "level": "PhD", "year": 2022, "student": "Onsia Nisar", "title": "Some Optimization Problems for Generalized Hukuhara Differentiable Interval-Valued Functions" },
+  { "level": "PhD", "year": 2020, "student": "Safia Mirza", "title": "Some Results and Properties of Dynamic Systems" },
+  { "level": "PhD", "year": 2020, "student": "Khurum Farhad", "title": "On Dynamic Equations and Inequalities for Interval-Valued Functions" },
+  { "level": "PhD", "year": 2020, "student": "Anum Zahra", "title": "Some Control Theory Results and Properties for Descriptor Fractional Systems with Regular Pencils" },
+
+  { "level": "MPhil", "year": 2025, "student": "Atia Batool", "title": "Optimality Conditions for Generalized Proportional Caputo Fractional Variational Problems: Applications and Analysis" },
+  { "level": "MPhil", "year": 2025, "student": "Maleeha Ahmad", "title": "Generalized Fractional Ostrowski-Type Inequalities with Constant and Variable Order: New Variants and Applications" },
+  { "level": "MPhil", "year": 2025, "student": "Haji Muhammad", "title": "Multi-Objective Portfolio Optimization via Sub-Gradient-Supported Ellipsoid Techniques" },
+  { "level": "MPhil", "year": 2025, "student": "Muhammad Aqib", "title": "Center of Gravity Method: Applications in Facility Location and Inventory Management" },
+  { "level": "MPhil", "year": 2025, "student": "Faiqa", "title": "Advanced Interval q-Calculus Parametric Approach to Modeling Inventory with Deterioration and Price Impact" },
+
+  { "level": "MPhil", "year": 2024, "student": "Ouzaisha Aslam", "title": "Proportional Fractional Integrodifferential Systems with Delays: A Qualitative Study" },
+  { "level": "MPhil", "year": 2024, "student": "Madiha Rabani", "title": "Second-Order Möbius Type Dynamic Equations on Time Scales: A Study on Solution Properties" },
+  { "level": "MPhil", "year": 2024, "student": "Tayyaba Riaz", "title": "Granular Approach to Controllability and Observability in Fuzzy Linear Systems" },
+  { "level": "MPhil", "year": 2024, "student": "Maimoona Ansari", "title": "Möbius Type Difference Equations: A Study on Controllability, Observability, and Stability Criteria" },
+  { "level": "MPhil", "year": 2024, "student": "Adeela Manzoor", "title": "SVM-Based Binarization Strategies for Interval-Valued Multiclass Classification" },
+
+  { "level": "MPhil", "year": 2023, "student": "Wajiha Maqsood", "title": "Stability Analysis of Some Interval-Type Epidemic Models" },
+  { "level": "MPhil", "year": 2023, "student": "Maryam Khalid", "title": "Some Qualitative and Quantitative Properties of Higher Order Boundary Value Problems via Fixed Point Approaches" },
+  { "level": "MPhil", "year": 2023, "student": "Nida Javed", "title": "An Analytical Study of Some Interval Inventory Models via Parametric Approach" },
+
+  { "level": "MPhil", "year": 2021, "student": "Fatima Farooq", "title": "On Integral Inequalities for Interval-Valued Functions on Time Scales" },
+  { "level": "MPhil", "year": 2021, "student": "Salman Riaz", "title": "Some q-Fractional Integral Inequalities for Real-Valued and Interval-Valued Functions" },
+  { "level": "MPhil", "year": 2021, "student": "Hina Ijaz", "title": "Some Optimality and Duality Conditions for Non-Differentiable Interval-Valued Functions" },
+  { "level": "MPhil", "year": 2021, "student": "Rimsha", "title": "On Karush-Kuhn-Tucker Conditions for Interval-Valued Functions and its Applications in Support Vector Machines" },
+
+  { "level": "MPhil", "year": 2020, "student": "Usama Atta", "title": "On Solution Structure and its Properties of First Order Differential Algebraic Equations" },
+  { "level": "MPhil", "year": 2020, "student": "Shahnila Arshad", "title": "On Controller Design for the Air Charge Flow Dynamics of Diesel Engine through Intake Manifold" },
+  { "level": "MPhil", "year": 2020, "student": "Nudrat Yasmeen", "title": "Solution Structure and its Properties of Linear Fuzzy Differential Equations" },
+  { "level": "MPhil", "year": 2020, "student": "Tahmina Bashir", "title": "On Diesel Engine Exhaust Valve Controller Design and its Optimization" },
+  { "level": "MPhil", "year": 2020, "student": "Saba Iftikhar", "title": "Some Stability Properties of First Order Differential Algebraic Equations" },
+
+  { "level": "MPhil", "year": 2019, "student": "Khizra Bukhsh", "title": "Basic Theory of Conformable Fractional Dynamic and Integral Systems on Time Scales" },
+  { "level": "MPhil", "year": 2019, "student": "Zoubia Dastgeer", "title": "Characterization of Distinguishability for Fractional Linear Time Invariant Systems" },
+  { "level": "MPhil", "year": 2019, "student": "Tahira Shaheen", "title": "Volterra Type Generalized Hukuhara Integro-Differential Equations and its Solution Structure" },
+  { "level": "MPhil", "year": 2019, "student": "Ehsan Khan", "title": "Graph and Matroid Theoretical Characterizations of Structural Controllability" },
+  { "level": "MPhil", "year": 2019, "student": "Tazeen Gul", "title": "Some Stability Criterion for the Solutions of Conformable Fractional Differential Systems" },
+
+  { "level": "MPhil", "year": 2018, "student": "Madiha Iqbal", "title": "Necessary and Sufficient Conditions for Calculus of Variations Involving Conformable Fractional Differentiation" },
+  { "level": "MPhil", "year": 2018, "student": "Samee Ullah", "title": "Generalized Hukuhara Differentiable CW Convex Functions and its Corresponding Inequalities" },
+  { "level": "MPhil", "year": 2018, "student": "Rida Batool", "title": "On Controllability of Conformable Fractional Linear Time Invariant Control Systems" },
+  { "level": "MPhil", "year": 2018, "student": "Linta Manzoor", "title": "New Variants of Interval-Valued Inequalities Involving LC Partial Order" },
+  { "level": "MPhil", "year": 2018, "student": "Muhammad Zahid", "title": "Quaternionic Matrix Exponential and its Fundamental Properties" },
+  { "level": "MPhil", "year": 2018, "student": "Nudrat Ishaq", "title": "Characterizations of Observability for Conformable Linear Control Systems" },
+  { "level": "MPhil", "year": 2018, "student": "Maria Bibi", "title": "UC-Preinvex Functions and its Corresponding Interval-Valued Inequalities" },
+
+  { "level": "MPhil", "year": 2017, "student": "Muhammad Waqas", "title": "Observability Results and Properties for Switched Linear Differential Equations" },
+  { "level": "MPhil", "year": 2017, "student": "Najam Abbas Khan", "title": "Controllability Results and Properties for Switched Linear Differential Equations" },
+  { "level": "MPhil", "year": 2017, "student": "Misbah Rasheed", "title": "Solution Methods for Volterra Interval Integral Equations" },
+  { "level": "MPhil", "year": 2017, "student": "Abdul Sattar", "title": "Stability Results and Properties for Switched Linear Differential Equations" },
+  { "level": "MPhil", "year": 2017, "student": "Syed Irtaza Hassnain", "title": "Hermite-Hadamard Type Inequalities for Interval-Valued Functions under CW Partial Order" },
+  { "level": "MPhil", "year": 2017, "student": "Shagufta Naz", "title": "Solution Methods for Fredholm Interval Integral Equations" },
+
+  { "level": "MPhil", "year": 2016, "student": "Muhammad Madni", "title": "Some Results on Controllability and Observability of Linear Partial Differential Equations" },
+  { "level": "MPhil", "year": 2016, "student": "Ilyas Haider", "title": "Hermite-Hadamard Type Inequalities for Interval-Valued Functions under LU Partial Order" },
+  { "level": "MPhil", "year": 2016, "student": "Muhammad Rashid Jamal", "title": "Hermite-Hadamard Type Inequalities for Interval-Valued Functions under LS Partial Order" },
+  { "level": "MPhil", "year": 2016, "student": "Saima Naz", "title": "Floquet Theory of q-Difference Equations and its Applications in Controllability" },
+
+  { "level": "MPhil", "year": 2015, "student": "Gulnaz Atta", "title": "Controllability and Observability Criteria for the Linear Impulsive Adjoint Dynamic Systems on Time Scales" },
+  { "level": "MPhil", "year": 2015, "student": "Aqsa Sahar", "title": "Some Qualitative Properties of the Interval Differential Equations on Time Scales" },
+  { "level": "MPhil", "year": 2015, "student": "Waqas Ishfaq", "title": "Solution Method for Linear Interval Differential Equation" },
+  { "level": "MPhil", "year": 2015, "student": "Fatima Khan", "title": "Some Control Theory Results for Impulsive Fractional Linear Time Invariant Systems" }
+]
