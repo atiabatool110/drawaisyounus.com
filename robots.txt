@@ -1,3 +1,4 @@
 User-agent: *
 Allow: /
-Sitemap: https://awaisyounus.com/sitemap.xml
+
+Sitemap: https://drawaisyounus.com/sitemap.xml
